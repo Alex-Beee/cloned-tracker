@@ -1,0 +1,27 @@
+{
+  "generatedAt": "2025-11-21T21:29:22.846Z",
+  "tools": {
+    "classify-feed": {
+      "name": "classify-feed",
+      "description": "Batch-classify feed items via droid exec + GLM 4.6 and persist label metadata.",
+      "version": "0.1.0",
+      "entry": "tools/classify-feed/script.js",
+      "hash": "0b0e87ac3a8da326d3d7caf870d57132a86ddf2e98748cfa0ceab5ed56132cd3",
+      "size": 7226,
+      "args": [
+        "--input <path>",
+        "--output <path>",
+        "--dry-run",
+        "--max-batch <n>",
+        "--label-field <key>",
+        "--stats <path>"
+      ],
+      "env": [
+        "FACTORY_API_KEY",
+        "MODEL_ID",
+        "MODEL_REASONING",
+        "CLASSIFIER_MAX_BATCH"
+      ]
+    }
+  }
+}

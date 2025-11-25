@@ -1,0 +1,12 @@
+{
+  "generatedAt": "2025-11-22T20:19:38.124Z",
+  "total": 184,
+  "counts": {
+    "mention": 66,
+    "other": 22,
+    "question": 31,
+    "love": 50,
+    "bug": 15
+  },
+  "percentOther": 11.96
+}
